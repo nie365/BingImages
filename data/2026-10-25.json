@@ -1,0 +1,87 @@
+{
+  "name": "OHR.MaligneFest_ZH-CN8343066766",
+  "urlbase": "/th?id=OHR.MaligneFest_ZH-CN8343066766",
+  "copyright_cn": "玛琳湖，贾斯珀国家公园，艾伯塔省，加拿大 (© Andrey Popov/Getty Images)",
+  "copyrightlink": "/search?q=%e7%8e%9b%e7%90%b3%e6%b9%96&form=hpcapt&mkt=zh-cn",
+  "desc": "",
+  "copyright": "Maligne Lake, Jasper National Park, Alberta, Canada (© Andrey Popov/Getty Images)",
+  "raw_size": "3840x2160",
+  "url": {
+    "UHD": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_UHD.jpg",
+    "1920x1080": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_1920x1080.jpg",
+    "1024x768": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_1024x768.jpg",
+    "1366x768": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_1366x768.jpg",
+    "800x480": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_800x480.jpg",
+    "1080x1920": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_1080x1920.jpg",
+    "480x800": "https://www.bing.com/th?id=OHR.MaligneFest_ZH-CN8343066766_480x800.jpg"
+  },
+  "telegram": {
+    "archive": {
+      "UHD": {
+        "message_id": 16537,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJlq3fVgaTbOktJwXxZnxaU5ivkh9AACiCMAAhSH8FafrzOVZRGTPD0E"
+      },
+      "1920x1080": {
+        "message_id": 16538,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJpq3fVhNlftv_sKKKJpSkb67rqNxAACiSMAAhSH8FbYKviXUpeKhD0E"
+      },
+      "1024x768": {
+        "message_id": 16539,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJtq3fVizMMkTMA1tvTxLFKyTMbUggACiiMAAhSH8FY0BfQmD3YxND0E"
+      },
+      "1366x768": {
+        "message_id": 16540,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJxq3fVkPeakp0s-zA9sS5Q7q6d57AACiyMAAhSH8FbUKAzrLD4qnz0E"
+      },
+      "800x480": {
+        "message_id": 16541,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJ1q3fVl4VIt82o5l6-o84JpwBgyyAACjCMAAhSH8FaOIKimvL-dDj0E"
+      },
+      "1080x1920": {
+        "message_id": 16542,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJ5q3fVmBkbf0LqSCew4cWK8ElwFKgACjSMAAhSH8FbT3BiVvz1bBj0E"
+      },
+      "480x800": {
+        "message_id": 16543,
+        "file_id": "BQACAgUAAx0EZTyx0QACQJ9q3fVouLnILolK1UZJGXVASCT_CAACjiMAAhSH8FbwCiY8SAY8vz0E"
+      }
+    },
+    "photo": [
+      {
+        "file_id": "AgACAgUAAx0EZTyx0QACQKFq3fVqoRzWGRAnU3ROFNo2HhE7qAAC4xJrGxSH8FYuZ8hKtySVZQEAAwIAA3MAAz0E",
+        "file_unique_id": "AQAD4xJrGxSH8FZ4",
+        "file_size": 842,
+        "width": 90,
+        "height": 51
+      },
+      {
+        "file_id": "AgACAgUAAx0EZTyx0QACQKFq3fVqoRzWGRAnU3ROFNo2HhE7qAAC4xJrGxSH8FYuZ8hKtySVZQEAAwIAA20AAz0E",
+        "file_unique_id": "AQAD4xJrGxSH8FZy",
+        "file_size": 12891,
+        "width": 320,
+        "height": 180
+      },
+      {
+        "file_id": "AgACAgUAAx0EZTyx0QACQKFq3fVqoRzWGRAnU3ROFNo2HhE7qAAC4xJrGxSH8FYuZ8hKtySVZQEAAwIAA3gAAz0E",
+        "file_unique_id": "AQAD4xJrGxSH8FZ9",
+        "file_size": 71951,
+        "width": 800,
+        "height": 450
+      },
+      {
+        "file_id": "AgACAgUAAx0EZTyx0QACQKFq3fVqoRzWGRAnU3ROFNo2HhE7qAAC4xJrGxSH8FYuZ8hKtySVZQEAAwIAA3kAAz0E",
+        "file_unique_id": "AQAD4xJrGxSH8FZ-",
+        "file_size": 188122,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file_id": "AgACAgUAAx0EZTyx0QACQKFq3fVqoRzWGRAnU3ROFNo2HhE7qAAC4xJrGxSH8FYuZ8hKtySVZQEAAwIAA3cAAz0E",
+        "file_unique_id": "AQAD4xJrGxSH8FZ8",
+        "file_size": 331717,
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  }
+}
